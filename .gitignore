@@ -1,0 +1,7 @@
+# Local environment variables and secrets
+.env
+.env.*
+# Only sanitized templates may be tracked
+!.env.example
+!.env.sample
+!.env.template
